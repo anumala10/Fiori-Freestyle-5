@@ -1,0 +1,35 @@
+<mvc:View
+  controllerName="demo.demo4.controller.DetailView"
+  xmlns:mvc="sap.ui.core.mvc"
+  xmlns="sap.m"
+  xmlns:f="sap.ui.layout.form">
+  <Page title="Invoice Detail" showNavButton="true" navButtonPress=".onNavBack">
+    <content>
+      <VBox class="sapUiSmallMargin">
+        <ObjectHeader
+          title="{invoice>id}"
+          number="{invoice>amount}"
+          numberUnit="{invoice>currency}"/>
+        <ObjectStatus
+          class="sapUiTinyMarginTop"
+          text="{invoice>status}"/>
+        <f:SimpleForm
+          class="sapUiMediumMarginTop"
+          editable="true"
+          layout="ResponsiveGridLayout">
+          <Label text="Vendor"/>
+          <Input value="{invoice>vendor}"/>
+          <Label text="Amount"/>
+          <Input value="{invoice>amount}" type="Number"/>
+          <Label text="Description"/>
+          <TextArea value="{invoice>description}" rows="4"/>
+        </f:SimpleForm>
+        <HBox class="sapUiMediumMarginTop" renderType="Bare">
+          <Button text="Save" type="Emphasized" press=".onSave"/>
+          <Button text="Approve" class="sapUiTinyMarginBegin" press=".onApprove"/>
+          <Button text="Reject" class="sapUiTinyMarginBegin" type="Reject" press=".onReject"/>
+        </HBox>
+      </VBox>
+    </content>
+  </Page>
+</mvc:View>

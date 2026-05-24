@@ -1,0 +1,44 @@
+<mvc:View controllerName="demo.demo4.controller.MainView"
+    xmlns:mvc="sap.ui.core.mvc"
+    xmlns="sap.m">
+    <Page id="page" title="Invoice Approval App">
+    <content>
+      <VBox class="sapUiSmallMargin">
+        <SearchField
+          width="100%"
+          placeholder="Search by invoice ID or vendor"
+          liveChange=".onSearch"/>
+        <Table
+          id="invoiceTable"
+          class="sapUiSmallMarginTop"
+          items="{invoice>/Invoices}"
+          itemPress=".onSelectInvoice">
+          <columns>
+            <Column>
+              <Text text="Invoice ID"/>
+            </Column>
+            <Column>
+              <Text text="Vendor"/>
+            </Column>
+            <Column hAlign="End">
+              <Text text="Amount"/>
+            </Column>
+            <Column>
+              <Text text="Status"/>
+            </Column>
+          </columns>
+          <items>
+            <ColumnListItem type="Navigation">
+              <cells>
+                <Text text="{invoice>id}"/>
+                <Text text="{invoice>vendor}"/>
+                <ObjectNumber number="{invoice>amount}" unit="{invoice>currency}"/>
+                <ObjectStatus text="{invoice>status}"/>
+              </cells>
+            </ColumnListItem>
+          </items>
+        </Table>
+      </VBox>
+    </content>
+  </Page>
+</mvc:View>

@@ -1,0 +1,28 @@
+{
+  "Invoices": [
+    {
+      "id": "INV-1001",
+      "vendor": "ABC Supplies",
+      "amount": 1250,
+      "currency": "USD",
+      "status": "Pending",
+      "description": "Office chairs purchase"
+    },
+    {
+      "id": "INV-1002",
+      "vendor": "Delta Services",
+      "amount": 840,
+      "currency": "USD",
+      "status": "Approved",
+      "description": "Laptop maintenance"
+    },
+    {
+      "id": "INV-1003",
+      "vendor": "Northwind Traders",
+      "amount": 2190,
+      "currency": "USD",
+      "status": "Rejected",
+      "description": "Conference room screens"
+    }
+  ]
+}
