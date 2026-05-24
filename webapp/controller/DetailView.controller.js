@@ -61,7 +61,7 @@ sap.ui.define([
     },
 
     onNavBack: function () {
-      this.getOwnerComponent().getRouter().navTo("main");
+      this.getOwnerComponent().getRouter().navTo("RouteMainView");
     }
   });
 });
